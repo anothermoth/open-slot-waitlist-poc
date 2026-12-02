@@ -1,0 +1,24 @@
+:root { font-family: Georgia, "Times New Roman", serif; color: #1c1917; background: #f6f1ea; }
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 1100px; padding: 32px 24px 64px; }
+header { display: flex; justify-content: space-between; gap: 24px; align-items: flex-start; margin-bottom: 24px; }
+.eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.75rem; color: #57534e; margin: 0 0 6px; font-family: ui-sans-serif, system-ui, sans-serif; }
+h1 { font-size: 2.4rem; margin: 0 0 8px; }
+.lede { margin: 0; max-width: 40rem; line-height: 1.45; }
+h2 { font-size: 1.1rem; margin: 0 0 12px; font-family: ui-sans-serif, system-ui, sans-serif; }
+main { display: grid; gap: 28px; }
+.cards { display: grid; gap: 10px; }
+.card { background: #fff; border: 1px solid #e7e0d6; border-radius: 10px; padding: 12px 14px; display: grid; gap: 4px; }
+.card header { display: flex; justify-content: space-between; margin: 0; align-items: baseline; }
+.muted { color: #57534e; font-size: 0.9rem; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+button { font: inherit; font-family: ui-sans-serif, system-ui, sans-serif; border: 0; background: #1c1917; color: #fff; padding: 8px 12px; border-radius: 8px; cursor: pointer; }
+button.secondary { background: #fff; color: #1c1917; border: 1px solid #1c1917; }
+.status { font-family: ui-sans-serif, system-ui, sans-serif; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; }
+.status.booked { color: #166534; }
+.status.cancelled { color: #9a3412; }
+.status.pending { color: #9a3412; }
+.status.accepted { color: #166534; }
+.status.superseded, .status.declined, .status.expired, .status.withdrawn { color: #57534e; }
+#banner { background: #111; color: #fff; padding: 10px 14px; border-radius: 8px; }
+#banner[hidden] { display: none; }
